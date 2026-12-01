@@ -1,0 +1,15 @@
+label,value,low,high,repetitions,source_case,source_metric,factor,unit,display,workers
+90% reads,14010.4,13033.7,15713.1,5,78,throughput_rps,1,completed requests per second,,1
+90% reads,16775.1,16774.4,16775.5,5,81,throughput_rps,1,completed requests per second,,2
+90% reads,16772.7,16772.3,16773.3,5,84,throughput_rps,1,completed requests per second,,4
+90% reads,16767.2,16766.2,16768.2,5,87,throughput_rps,1,completed requests per second,,8
+90% reads,16757.3,16756.6,16757.6,5,90,throughput_rps,1,completed requests per second,,16
+90% reads,16729.3,16726.8,16734.6,5,93,throughput_rps,1,completed requests per second,,32
+90% reads,11584.6,10506.0,12190.1,5,96,throughput_rps,1,completed requests per second,,64
+90% writes,10023.6,9734.0,10934.8,5,80,throughput_rps,1,completed requests per second,,1
+90% writes,15666.9,14032.7,16772.6,5,83,throughput_rps,1,completed requests per second,,2
+90% writes,16712.4,15427.8,16765.0,5,86,throughput_rps,1,completed requests per second,,4
+90% writes,15815.2,15805.1,16754.8,5,89,throughput_rps,1,completed requests per second,,8
+90% writes,16749.2,14915.3,16749.9,5,92,throughput_rps,1,completed requests per second,,16
+90% writes,16668.9,16225.5,16689.6,5,95,throughput_rps,1,completed requests per second,,32
+90% writes,11504.3,10616.8,12195.1,5,98,throughput_rps,1,completed requests per second,,64

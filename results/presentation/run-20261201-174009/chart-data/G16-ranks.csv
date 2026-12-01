@@ -1,0 +1,22 @@
+strategy,id,arrival_rank,admission_rank,admission_ms,scope
+B,1.0,1,1,0.0069,same-file writes; writer preference; synthetic 100ms
+B,2.0,2,2,105.751,same-file writes; writer preference; synthetic 100ms
+B,3.0,3,6,573.513,same-file writes; writer preference; synthetic 100ms
+B,4.0,4,4,337.454,same-file writes; writer preference; synthetic 100ms
+B,5.0,5,7,694.487,same-file writes; writer preference; synthetic 100ms
+B,6.0,6,5,457.39,same-file writes; writer preference; synthetic 100ms
+B,7.0,7,3,213.465,same-file writes; writer preference; synthetic 100ms
+C,1.0,1,1,0.0061,same-file writes; writer preference; synthetic 100ms
+C,2.0,2,3,255.084,same-file writes; writer preference; synthetic 100ms
+C,3.0,3,7,746.212,same-file writes; writer preference; synthetic 100ms
+C,4.0,4,4,379.009,same-file writes; writer preference; synthetic 100ms
+C,5.0,5,5,491.011,same-file writes; writer preference; synthetic 100ms
+C,6.0,6,2,122.021,same-file writes; writer preference; synthetic 100ms
+C,7.0,7,6,614.083,same-file writes; writer preference; synthetic 100ms
+D3,1.0,1,1,0.0071,same-file writes; writer preference; synthetic 100ms
+D3,2.0,2,2,106.262,same-file writes; writer preference; synthetic 100ms
+D3,3.0,3,3,213.772,same-file writes; writer preference; synthetic 100ms
+D3,4.0,4,4,321.181,same-file writes; writer preference; synthetic 100ms
+D3,5.0,5,5,428.563,same-file writes; writer preference; synthetic 100ms
+D3,6.0,6,6,539.086,same-file writes; writer preference; synthetic 100ms
+D3,7.0,7,7,645.338,same-file writes; writer preference; synthetic 100ms

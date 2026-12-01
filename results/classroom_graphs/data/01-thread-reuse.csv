@@ -1,0 +1,5 @@
+label,value,low,high,repetitions,source_case,source_metric,factor,unit,display
+"A new thread
+for every request",4572.0,4572.0,4572.0,5,0,created_threads,1,threads,"4,572"
+"A reusable
+thread pool",8.0,8.0,8.0,5,18,created_threads,1,threads,8

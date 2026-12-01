@@ -1,0 +1,9 @@
+panel,series,x,case,metric,n,median,q1,q3
+W=2: requests targeting B/C,A,clustered,,free_file_latency_ms,1,44.7891,44.7891,44.7891
+W=2: requests targeting B/C,A,interleaved,,free_file_latency_ms,1,36.7675,36.7675,36.7675
+W=2: requests targeting B/C,D3,clustered,,free_file_latency_ms,1,165.07299999999998,165.07299999999998,165.07299999999998
+W=2: requests targeting B/C,D3,interleaved,,free_file_latency_ms,1,75.19579999999999,75.19579999999999,75.19579999999999
+W=4: requests targeting B/C,A,clustered,,free_file_latency_ms,1,34.47195,34.47195,34.47195
+W=4: requests targeting B/C,A,interleaved,,free_file_latency_ms,1,51.448750000000004,51.448750000000004,51.448750000000004
+W=4: requests targeting B/C,D3,clustered,,free_file_latency_ms,1,126.71000000000001,126.71000000000001,126.71000000000001
+W=4: requests targeting B/C,D3,interleaved,,free_file_latency_ms,1,52.2323,52.2323,52.2323

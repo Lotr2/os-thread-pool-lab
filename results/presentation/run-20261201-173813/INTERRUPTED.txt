@@ -1,0 +1,1 @@
+Interrupted during warmup: CPU capture was found to include post-drain validation/export. No retained performance conclusions are drawn from this run set. See the subsequent run set with frozen end-of-window resources.

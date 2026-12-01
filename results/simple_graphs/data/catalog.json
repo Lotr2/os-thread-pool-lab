@@ -1,0 +1,50 @@
+[
+  {
+    "name": "01-throughput-vs-workers-read-heavy",
+    "png": "01-throughput-vs-workers-read-heavy.png",
+    "svg": "svg/01-throughput-vs-workers-read-heavy.svg",
+    "data": "data/01-throughput-vs-workers-read-heavy.csv"
+  },
+  {
+    "name": "02-throughput-vs-workers-write-heavy",
+    "png": "02-throughput-vs-workers-write-heavy.png",
+    "svg": "svg/02-throughput-vs-workers-write-heavy.svg",
+    "data": "data/02-throughput-vs-workers-write-heavy.csv"
+  },
+  {
+    "name": "03-unnecessary-wakes-vs-files",
+    "png": "03-unnecessary-wakes-vs-files.png",
+    "svg": "svg/03-unnecessary-wakes-vs-files.svg",
+    "data": "data/03-unnecessary-wakes-vs-files.csv"
+  },
+  {
+    "name": "04-cpu-vs-files-hotspot",
+    "png": "04-cpu-vs-files-hotspot.png",
+    "svg": "svg/04-cpu-vs-files-hotspot.svg",
+    "data": "data/04-cpu-vs-files-hotspot.csv"
+  },
+  {
+    "name": "05-cpu-vs-files-uniform",
+    "png": "05-cpu-vs-files-uniform.png",
+    "svg": "svg/05-cpu-vs-files-uniform.svg",
+    "data": "data/05-cpu-vs-files-uniform.csv"
+  },
+  {
+    "name": "06-idle-cpu",
+    "png": "06-idle-cpu.png",
+    "svg": "svg/06-idle-cpu.svg",
+    "data": "data/06-idle-cpu.csv"
+  },
+  {
+    "name": "07-threads-created",
+    "png": "extra/07-threads-created.png",
+    "svg": "extra/07-threads-created.svg",
+    "data": "data/07-threads-created.csv"
+  },
+  {
+    "name": "08-selective-notification",
+    "png": "extra/08-selective-notification.png",
+    "svg": "extra/08-selective-notification.svg",
+    "data": "data/08-selective-notification.csv"
+  }
+]

@@ -1,0 +1,25 @@
+case,label,metric,median,q1,q3,repeats
+0,thread/operation · W8 N3 · R50 · uniform · steady · 300/s,throughput_rps,297.999,297.36400000000003,298.071,3
+0,thread/operation · W8 N3 · R50 · uniform · steady · 300/s,latency_p95_ms,0.9813,0.94965,0.9857,3
+0,thread/operation · W8 N3 · R50 · uniform · steady · 300/s,cpu_core_equivalents,0.0193183,0.00965915,0.01935965,3
+0,thread/operation · W8 N3 · R50 · uniform · steady · 300/s,unnecessary_wakes,0.0,0.0,0.0,3
+1,busy/operation · W8 N3 · R50 · uniform · steady · 300/s,throughput_rps,296.639,296.2855,298.8335,3
+1,busy/operation · W8 N3 · R50 · uniform · steady · 300/s,latency_p95_ms,0.6725,0.59095,14.31955,3
+1,busy/operation · W8 N3 · R50 · uniform · steady · 300/s,cpu_core_equivalents,5.93406,5.82527,6.07334,3
+1,busy/operation · W8 N3 · R50 · uniform · steady · 300/s,unnecessary_wakes,0.0,0.0,0.0,3
+2,poll/operation · W8 N3 · R50 · uniform · steady · 300/s · poll 10ms,throughput_rps,289.334,287.586,290.78499999999997,3
+2,poll/operation · W8 N3 · R50 · uniform · steady · 300/s · poll 10ms,latency_p95_ms,47.403,46.82165,47.823499999999996,3
+2,poll/operation · W8 N3 · R50 · uniform · steady · 300/s · poll 10ms,cpu_core_equivalents,0.0190258,0.018931299999999998,0.03742675,3
+2,poll/operation · W8 N3 · R50 · uniform · steady · 300/s · poll 10ms,unnecessary_wakes,0.0,0.0,0.0,3
+3,cv/global · W8 N3 · R50 · uniform · steady · 300/s,throughput_rps,298.206,297.40650000000005,298.641,3
+3,cv/global · W8 N3 · R50 · uniform · steady · 300/s,latency_p95_ms,0.9587,0.8422000000000001,1.06705,3
+3,cv/global · W8 N3 · R50 · uniform · steady · 300/s,cpu_core_equivalents,0.0194711,0.00973555,0.15534405,3
+3,cv/global · W8 N3 · R50 · uniform · steady · 300/s,unnecessary_wakes,100.0,80.5,104.0,3
+4,cv/file · W8 N3 · R50 · uniform · steady · 300/s,throughput_rps,297.285,296.70950000000005,298.9725,3
+4,cv/file · W8 N3 · R50 · uniform · steady · 300/s,latency_p95_ms,0.8092,0.7706500000000001,0.82735,3
+4,cv/file · W8 N3 · R50 · uniform · steady · 300/s,cpu_core_equivalents,0.0193545,0.00967725,0.08797425,3
+4,cv/file · W8 N3 · R50 · uniform · steady · 300/s,unnecessary_wakes,28.0,27.0,28.5,3
+5,cv/operation · W8 N3 · R50 · uniform · steady · 300/s,throughput_rps,296.384,296.27049999999997,297.996,3
+5,cv/operation · W8 N3 · R50 · uniform · steady · 300/s,latency_p95_ms,0.9437,0.8444,0.96595,3
+5,cv/operation · W8 N3 · R50 · uniform · steady · 300/s,cpu_core_equivalents,0.250654,0.125327,0.25075000000000003,3
+5,cv/operation · W8 N3 · R50 · uniform · steady · 300/s,unnecessary_wakes,0.0,0.0,0.0,3

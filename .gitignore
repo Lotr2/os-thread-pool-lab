@@ -1,0 +1,8 @@
+build/
+runtime/
+__pycache__/
+*.pyc
+# Raw per-run measurements (~1.4 GB); summaries, figures and chart data are committed
+results/presentation/*/raw/
+# Office lock files
+~$*

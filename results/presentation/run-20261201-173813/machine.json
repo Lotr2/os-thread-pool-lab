@@ -1,0 +1,24 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.12",
+  "logical_cores": 8,
+  "physical_cores": 4,
+  "cpu": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+  "build_flags": "-std=c++20 -O2 -pthread",
+  "io_policy": "Buffered independent handles; flush/close writes; no fsync or cache eviction. Warm OS cache.",
+  "filesystem": "Unmeasured; record storage device and filesystem on presentation machine.",
+  "compiler": "g++ (Rev8, Built by MSYS2 project) 15.2.0",
+  "captured_at": "2026-12-01T15:38:24.253751+00:00",
+  "repository_commit": null,
+  "source_sha256": {
+    "src\\main.cpp": "f3d073c64f1db759bb83ee535f02c679ce3b44db7cefc17de61804c3f446f344",
+    "src\\monitor.hpp": "7b1dd4e46577cdf6dda8cd785967299ac912e8464dae078a8acc9697bc0a5602",
+    "build\\pool_lab.exe": "7ddb9d76ace85262c452afc6696c30a6d5e3cf851fa09f4ef613064341e9e093"
+  },
+  "affinity": "Inherited; unchanged",
+  "power_configuration": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "RAM_bytes": null,
+  "P_E_core_topology": "Unavailable; no topology attribution",
+  "physical_core_source": "GetLogicalProcessorInformationEx(RelationProcessorCore)",
+  "cpu_model": "Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz"
+}

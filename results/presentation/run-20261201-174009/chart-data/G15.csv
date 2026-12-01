@@ -1,0 +1,61 @@
+panel,series,x,case,metric,n,median,q1,q3
+Derived logical condition queues,D1,1,,DERIVED logical conditions,0,2,2,2
+Derived logical condition queues,D1,3,,DERIVED logical conditions,0,2,2,2
+Derived logical condition queues,D1,8,,DERIVED logical conditions,0,2,2,2
+Derived logical condition queues,D1,16,,DERIVED logical conditions,0,2,2,2
+Derived logical condition queues,D1,32,,DERIVED logical conditions,0,2,2,2
+Derived logical condition queues,D2,1,,DERIVED logical conditions,0,2,2,2
+Derived logical condition queues,D2,3,,DERIVED logical conditions,0,4,4,4
+Derived logical condition queues,D2,8,,DERIVED logical conditions,0,9,9,9
+Derived logical condition queues,D2,16,,DERIVED logical conditions,0,17,17,17
+Derived logical condition queues,D2,32,,DERIVED logical conditions,0,33,33,33
+Derived logical condition queues,D3,1,,DERIVED logical conditions,0,3,3,3
+Derived logical condition queues,D3,3,,DERIVED logical conditions,0,7,7,7
+Derived logical condition queues,D3,8,,DERIVED logical conditions,0,17,17,17
+Derived logical condition queues,D3,16,,DERIVED logical conditions,0,33,33,33
+Derived logical condition queues,D3,32,,DERIVED logical conditions,0,65,65,65
+Derived textbook base semaphores,D1,1,,DERIVED base semaphores,0,4,4,4
+Derived textbook base semaphores,D1,3,,DERIVED base semaphores,0,4,4,4
+Derived textbook base semaphores,D1,8,,DERIVED base semaphores,0,4,4,4
+Derived textbook base semaphores,D1,16,,DERIVED base semaphores,0,4,4,4
+Derived textbook base semaphores,D1,32,,DERIVED base semaphores,0,4,4,4
+Derived textbook base semaphores,D2,1,,DERIVED base semaphores,0,4,4,4
+Derived textbook base semaphores,D2,3,,DERIVED base semaphores,0,6,6,6
+Derived textbook base semaphores,D2,8,,DERIVED base semaphores,0,11,11,11
+Derived textbook base semaphores,D2,16,,DERIVED base semaphores,0,19,19,19
+Derived textbook base semaphores,D2,32,,DERIVED base semaphores,0,35,35,35
+Derived textbook base semaphores,D3,1,,DERIVED base semaphores,0,5,5,5
+Derived textbook base semaphores,D3,3,,DERIVED base semaphores,0,9,9,9
+Derived textbook base semaphores,D3,8,,DERIVED base semaphores,0,19,19,19
+Derived textbook base semaphores,D3,16,,DERIVED base semaphores,0,35,35,35
+Derived textbook base semaphores,D3,32,,DERIVED base semaphores,0,67,67,67
+Measured process peak working set,D1,1.0,125.0,peak_rss_bytes,5.0,8962048.0,8912896.0,8962048.0
+Measured process peak working set,D1,3.0,129.0,peak_rss_bytes,5.0,8445952.0,8425472.0,8548352.0
+Measured process peak working set,D1,8.0,133.0,peak_rss_bytes,5.0,8474624.0,8462336.0,8511488.0
+Measured process peak working set,D1,16.0,137.0,peak_rss_bytes,5.0,8470528.0,8441856.0,8478720.0
+Measured process peak working set,D1,32.0,141.0,peak_rss_bytes,5.0,8396800.0,8232960.0,8441856.0
+Measured process peak working set,D2,1.0,145.0,peak_rss_bytes,5.0,8970240.0,8892416.0,9146368.0
+Measured process peak working set,D2,3.0,149.0,peak_rss_bytes,5.0,8478720.0,8470528.0,8482816.0
+Measured process peak working set,D2,8.0,153.0,peak_rss_bytes,5.0,8425472.0,8384512.0,8437760.0
+Measured process peak working set,D2,16.0,157.0,peak_rss_bytes,5.0,8478720.0,8433664.0,8491008.0
+Measured process peak working set,D2,32.0,161.0,peak_rss_bytes,5.0,8474624.0,8445952.0,8486912.0
+Measured process peak working set,D3,1.0,165.0,peak_rss_bytes,5.0,8712192.0,8617984.0,8896512.0
+Measured process peak working set,D3,3.0,168.0,peak_rss_bytes,5.0,8396800.0,8343552.0,8478720.0
+Measured process peak working set,D3,8.0,172.0,peak_rss_bytes,5.0,8429568.0,8359936.0,8458240.0
+Measured process peak working set,D3,16.0,176.0,peak_rss_bytes,5.0,8437760.0,8404992.0,8523776.0
+Measured process peak working set,D3,32.0,180.0,peak_rss_bytes,5.0,8486912.0,8392704.0,8503296.0
+Estimated condition + peak waiter objects,D1,1,125.0,ESTIMATED sizeof metadata,5,880.0,880.0,880.0
+Estimated condition + peak waiter objects,D1,3,129.0,ESTIMATED sizeof metadata,5,880.0,880.0,880.0
+Estimated condition + peak waiter objects,D1,8,133.0,ESTIMATED sizeof metadata,5,880.0,880.0,880.0
+Estimated condition + peak waiter objects,D1,16,137.0,ESTIMATED sizeof metadata,5,880.0,880.0,880.0
+Estimated condition + peak waiter objects,D1,32,141.0,ESTIMATED sizeof metadata,5,880.0,880.0,880.0
+Estimated condition + peak waiter objects,D2,1,145.0,ESTIMATED sizeof metadata,5,880.0,880.0,880.0
+Estimated condition + peak waiter objects,D2,3,149.0,ESTIMATED sizeof metadata,5,1248.0,1248.0,1248.0
+Estimated condition + peak waiter objects,D2,8,153.0,ESTIMATED sizeof metadata,5,2168.0,2168.0,2168.0
+Estimated condition + peak waiter objects,D2,16,157.0,ESTIMATED sizeof metadata,5,3640.0,3640.0,3640.0
+Estimated condition + peak waiter objects,D2,32,161.0,ESTIMATED sizeof metadata,5,6584.0,6584.0,6584.0
+Estimated condition + peak waiter objects,D3,1,165.0,ESTIMATED sizeof metadata,5,1064.0,1064.0,1064.0
+Estimated condition + peak waiter objects,D3,3,168.0,ESTIMATED sizeof metadata,5,1800.0,1800.0,1800.0
+Estimated condition + peak waiter objects,D3,8,172.0,ESTIMATED sizeof metadata,5,3640.0,3640.0,3640.0
+Estimated condition + peak waiter objects,D3,16,176.0,ESTIMATED sizeof metadata,5,6584.0,6584.0,6584.0
+Estimated condition + peak waiter objects,D3,32,180.0,ESTIMATED sizeof metadata,5,12472.0,12472.0,12472.0

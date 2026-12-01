@@ -1,0 +1,13 @@
+panel,series,x,case,metric,n,median,q1,q3
+Completed requests,D3,0,118.0,completed,5,10133.0,10099.0,10133.0
+Completed requests,D3,1,118.0,completed,5,790.0,783.0,824.0
+Completed requests,D3,2,118.0,completed,5,816.0,789.0,823.0
+Writer reservation time,D3,0,118.0,writer_reserved_ms,5,647.2129,586.4973,658.3316
+Writer reservation time,D3,1,118.0,writer_reserved_ms,5,58.1952,57.1302,61.216
+Writer reservation time,D3,2,118.0,writer_reserved_ms,5,62.5712,55.1866,71.2314
+"Reader occupied time (union, no double count)",D3,0,118.0,reader_reserved_ms,5,255.1066000000002,249.11280000000104,273.36750000000006
+"Reader occupied time (union, no double count)",D3,1,118.0,reader_reserved_ms,5,40.85209999999975,36.392099999999836,47.11830000000022
+"Reader occupied time (union, no double count)",D3,2,118.0,reader_reserved_ms,5,39.472699999999634,38.310300000000616,46.04629999999834
+P95 admission delay,D3,0,118.0,admission_p95_ms,5,1.588,1.4067,1.5964
+P95 admission delay,D3,1,118.0,admission_p95_ms,5,0.087,0.0853,0.0903
+P95 admission delay,D3,2,118.0,admission_p95_ms,5,0.0731,0.0726,0.0933

@@ -1,0 +1,37 @@
+panel,series,x,case,metric,n,median,q1,q3
+Actual observed submission rate,A,3810.0,0.0,actual_offered_rps,5.0,3811.379490075613,3811.3022663699226,3811.525683437574
+Actual observed submission rate,A,11440.0,2.0,actual_offered_rps,5.0,7802.648193900383,7403.819253177016,8065.920671344081
+Actual observed submission rate,A,16780.0,4.0,actual_offered_rps,5.0,7930.416200530706,7158.558534023916,8109.920497001383
+Actual observed submission rate,B,3810.0,6.0,actual_offered_rps,5.0,3814.398431982667,3814.3194944437023,3814.609478624417
+Actual observed submission rate,B,11440.0,8.0,actual_offered_rps,5.0,11452.618721740244,11452.567124583022,11453.270414743221
+Actual observed submission rate,B,16780.0,10.0,actual_offered_rps,5.0,16798.957238206378,16798.168194589445,16799.48284124935
+Actual observed submission rate,C,3810.0,12.0,actual_offered_rps,5.0,3814.0639247460404,3813.3480027516844,3815.498167918146
+Actual observed submission rate,C,11440.0,14.0,actual_offered_rps,5.0,11453.15191958981,11452.491640690609,11455.231674487495
+Actual observed submission rate,C,16780.0,16.0,actual_offered_rps,5.0,16805.708482262988,16805.446183135544,16806.596432594364
+Actual observed submission rate,D3,3810.0,18.0,actual_offered_rps,5.0,3815.407719844402,3815.0446967832354,3815.537979168882
+Actual observed submission rate,D3,11440.0,20.0,actual_offered_rps,5.0,11454.143914346667,11453.915491848336,11455.191525010863
+Actual observed submission rate,D3,16780.0,22.0,actual_offered_rps,5.0,16804.67476256668,16804.49243714381,16806.487011845005
+P95 producer lateness,A,3810.0,0.0,arrival_lateness_p95_ms,5.0,0.088464,0.076766,0.405659
+P95 producer lateness,A,11440.0,2.0,arrival_lateness_p95_ms,5.0,533.755,479.622,624.999
+P95 producer lateness,A,16780.0,4.0,arrival_lateness_p95_ms,5.0,1279.71,1219.82,1542.71
+P95 producer lateness,B,3810.0,6.0,arrival_lateness_p95_ms,5.0,0.036181,0.027889,0.042831
+P95 producer lateness,B,11440.0,8.0,arrival_lateness_p95_ms,5.0,0.070638,0.063608,0.078794
+P95 producer lateness,B,16780.0,10.0,arrival_lateness_p95_ms,5.0,0.151904,0.030228,0.171507
+P95 producer lateness,C,3810.0,12.0,arrival_lateness_p95_ms,5.0,0.001982,0.001854,0.002087
+P95 producer lateness,C,11440.0,14.0,arrival_lateness_p95_ms,5.0,0.002155,0.001902,0.003239
+P95 producer lateness,C,16780.0,16.0,arrival_lateness_p95_ms,5.0,0.00177,0.001614,0.002182
+P95 producer lateness,D3,3810.0,18.0,arrival_lateness_p95_ms,5.0,0.002856,0.002165,0.004234
+P95 producer lateness,D3,11440.0,20.0,arrival_lateness_p95_ms,5.0,0.177917,0.171878,0.197124
+P95 producer lateness,D3,16780.0,22.0,arrival_lateness_p95_ms,5.0,0.210083,0.194608,0.283323
+P95 completion minus scheduled arrival,A,3810.0,0.0,scheduled_p95_ms,5.0,0.40399999999999636,0.3930000000000007,0.9828999999999937
+P95 completion minus scheduled arrival,A,11440.0,2.0,scheduled_p95_ms,5.0,534.02,479.89999999999986,625.24
+P95 completion minus scheduled arrival,A,16780.0,4.0,scheduled_p95_ms,5.0,1279.9399999999998,1220.1200000000001,1542.93
+P95 completion minus scheduled arrival,B,3810.0,6.0,scheduled_p95_ms,5.0,0.23699999999996635,0.18299999999999983,0.2524000000000015
+P95 completion minus scheduled arrival,B,11440.0,8.0,scheduled_p95_ms,5.0,0.7560000000000855,0.75,0.8079999999999927
+P95 completion minus scheduled arrival,B,16780.0,10.0,scheduled_p95_ms,5.0,0.9649999999999181,0.31500000000005457,14.817000000000007
+P95 completion minus scheduled arrival,C,3810.0,12.0,scheduled_p95_ms,5.0,670.1299999999999,610.52,1028.9099999999999
+P95 completion minus scheduled arrival,C,11440.0,14.0,scheduled_p95_ms,5.0,6159.8099999999995,5993.75,6164.8099999999995
+P95 completion minus scheduled arrival,C,16780.0,16.0,scheduled_p95_ms,5.0,8756.18,8691.81,9344.69
+P95 completion minus scheduled arrival,D3,3810.0,18.0,scheduled_p95_ms,5.0,0.22199999999998,0.18999999999999773,0.32099999999999795
+P95 completion minus scheduled arrival,D3,11440.0,20.0,scheduled_p95_ms,5.0,3.7751099999999997,1.044400000000003,3.8165000000000013
+P95 completion minus scheduled arrival,D3,16780.0,22.0,scheduled_p95_ms,5.0,4.770900000000005,2.865400000000001,22.961000000000013

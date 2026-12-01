@@ -1,0 +1,25 @@
+panel,series,x,case,metric,n,median,q1,q3
+Threads created,A,3810.0,0.0,created_threads,5.0,4572.0,4572.0,4572.0
+Threads created,A,11440.0,2.0,created_threads,5.0,13728.0,13728.0,13728.0
+Threads created,A,16780.0,4.0,created_threads,5.0,20136.0,20136.0,20136.0
+Threads created,D3,3810.0,18.0,created_threads,5.0,8.0,8.0,8.0
+Threads created,D3,11440.0,20.0,created_threads,5.0,8.0,8.0,8.0
+Threads created,D3,16780.0,22.0,created_threads,5.0,8.0,8.0,8.0
+Peak live experiment threads,A,3810.0,0.0,peak_live_threads,5.0,3.0,3.0,4.0
+Peak live experiment threads,A,11440.0,2.0,peak_live_threads,5.0,5.0,5.0,8.0
+Peak live experiment threads,A,16780.0,4.0,peak_live_threads,5.0,6.0,5.0,8.0
+Peak live experiment threads,D3,3810.0,18.0,peak_live_threads,5.0,8.0,8.0,8.0
+Peak live experiment threads,D3,11440.0,20.0,peak_live_threads,5.0,8.0,8.0,8.0
+Peak live experiment threads,D3,16780.0,22.0,peak_live_threads,5.0,8.0,8.0,8.0
+CPU cost,A,3810.0,0.0,cpu_per_1000,5.0,0.4511154855643045,0.43402887139107615,0.4647856517935258
+CPU cost,A,11440.0,2.0,cpu_per_1000,5.0,0.3460081585081585,0.3277972027972028,0.37218677156177155
+CPU cost,A,16780.0,4.0,cpu_per_1000,5.0,0.34375645609853,0.34375645609853,0.3926425307906238
+CPU cost,D3,3810.0,18.0,cpu_per_1000,5.0,0.922736220472441,0.7757830271216097,1.004757217847769
+CPU cost,D3,11440.0,20.0,cpu_per_1000,5.0,0.3938119172494173,0.3653569347319347,0.43364801864801866
+CPU cost,D3,16780.0,22.0,cpu_per_1000,5.0,0.30961362733412795,0.29254171632896303,0.31116507747318234
+Peak working set,A,3810.0,0.0,peak_rss_bytes,5.0,6557696.0,6418432.0,6594560.0
+Peak working set,A,11440.0,2.0,peak_rss_bytes,5.0,8900608.0,8871936.0,8962048.0
+Peak working set,A,16780.0,4.0,peak_rss_bytes,5.0,11018240.0,10981376.0,11051008.0
+Peak working set,D3,3810.0,18.0,peak_rss_bytes,5.0,5844992.0,5840896.0,5853184.0
+Peak working set,D3,11440.0,20.0,peak_rss_bytes,5.0,7847936.0,7778304.0,7868416.0
+Peak working set,D3,16780.0,22.0,peak_rss_bytes,5.0,9449472.0,9412608.0,9469952.0

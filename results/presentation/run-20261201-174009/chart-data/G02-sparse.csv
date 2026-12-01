@@ -1,0 +1,7 @@
+panel,series,x,case,metric,n,median,q1,q3
+P95 end-to-end latency,A,A,25.0,latency_p95_ms,5.0,0.7115,0.7096,0.74
+P95 end-to-end latency,D3,D3,31.0,latency_p95_ms,5.0,0.5536,0.4714,0.5651
+Created native experiment threads,A,A,25.0,created_threads,5.0,20.0,20.0,20.0
+Created native experiment threads,D3,D3,31.0,created_threads,5.0,8.0,8.0,8.0
+Peak live experiment threads,A,A,25.0,peak_live_threads,5.0,1.0,1.0,1.0
+Peak live experiment threads,D3,D3,31.0,peak_live_threads,5.0,8.0,8.0,8.0

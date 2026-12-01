@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "Throughput by worker count",
+    "file": "01-throughput-vs-workers-read-heavy.png",
+    "svg": "svg/01-throughput-vs-workers-read-heavy.svg",
+    "data": "data/01-throughput-vs-workers-read-heavy.csv",
+    "source_table": "results/simple_graphs/data/01-throughput-vs-workers-read-heavy.csv",
+    "source_sha256": "847fc618b67d3ec3cdba761f222ad32f859738a18cfd5396222be4f1dc2af01d",
+    "x_scale": "log2"
+  },
+  {
+    "id": 2,
+    "title": "Throughput by worker count",
+    "file": "02-throughput-vs-workers-write-heavy.png",
+    "svg": "svg/02-throughput-vs-workers-write-heavy.svg",
+    "data": "data/02-throughput-vs-workers-write-heavy.csv",
+    "source_table": "results/simple_graphs/data/02-throughput-vs-workers-write-heavy.csv",
+    "source_sha256": "cdf5169e50c51c09d323d6ca1f6bdca4870ade73ea45725741d5b2577bf390e9",
+    "x_scale": "log2"
+  },
+  {
+    "id": 3,
+    "title": "Unnecessary wake-ups by file count",
+    "file": "03-unnecessary-wakes-vs-files.png",
+    "svg": "svg/03-unnecessary-wakes-vs-files.svg",
+    "data": "data/03-unnecessary-wakes-vs-files.csv",
+    "source_table": "results/simple_graphs/data/03-unnecessary-wakes-vs-files.csv",
+    "source_sha256": "730464dbf8fde89cd47e4f808f1122d9a56bcd263e39a2aa52d7c6fdae761609",
+    "x_scale": "linear"
+  },
+  {
+    "id": 4,
+    "title": "CPU cost by file count",
+    "file": "04-cpu-vs-files-hotspot.png",
+    "svg": "svg/04-cpu-vs-files-hotspot.svg",
+    "data": "data/04-cpu-vs-files-hotspot.csv",
+    "source_table": "results/simple_graphs/data/04-cpu-vs-files-hotspot.csv",
+    "source_sha256": "b3c9c2eaeb14b155a8face741f11cc9ada6588f579de861907151ff4d1750e94",
+    "x_scale": "linear"
+  },
+  {
+    "id": 5,
+    "title": "CPU cost by file count",
+    "file": "05-cpu-vs-files-uniform.png",
+    "svg": "svg/05-cpu-vs-files-uniform.svg",
+    "data": "data/05-cpu-vs-files-uniform.csv",
+    "source_table": "results/simple_graphs/data/05-cpu-vs-files-uniform.csv",
+    "source_sha256": "f4b63f88448dd66e93668077d3983c843fc898fac81d36b907238b9e2884c515",
+    "x_scale": "linear"
+  },
+  {
+    "id": 6,
+    "title": "CPU usage while no tasks arrive",
+    "file": "06-idle-cpu.png",
+    "svg": "svg/06-idle-cpu.svg",
+    "data": "data/06-idle-cpu.csv",
+    "source_table": "results/simple_graphs/data/06-idle-cpu.csv",
+    "source_sha256": "f532618b4156aa27dc991a54933261cbcc8eb2a64dc6d32598d9e22e64fa6854",
+    "x_scale": "linear"
+  },
+  {
+    "id": 7,
+    "title": "Threads created by workload size",
+    "file": "07-threads-created.png",
+    "svg": "svg/07-threads-created.svg",
+    "data": "data/07-threads-created.csv",
+    "source_table": "results/simple_graphs/data/07-threads-created.csv",
+    "source_sha256": "f3ae3250e6cf0b83a4649e9fc6fc064e07e70fd3e542e7ec3aee50220f710537",
+    "x_scale": "linear"
+  },
+  {
+    "id": 8,
+    "title": "Condition returns after File A is released",
+    "file": "08-selective-notification.png",
+    "svg": "svg/08-selective-notification.svg",
+    "data": "data/08-selective-notification.csv",
+    "source_table": "results/simple_graphs/data/08-selective-notification.csv",
+    "source_sha256": "4b316380b43521b021cc11248eac00d80e9bc517f3494b6b2448fec6d5c85701",
+    "x_scale": "linear"
+  },
+  {
+    "id": 9,
+    "title": "CPU cost by worker count",
+    "file": "09-cpu-vs-workers-read-heavy.png",
+    "svg": "svg/09-cpu-vs-workers-read-heavy.svg",
+    "data": "data/09-cpu-vs-workers-read-heavy.csv",
+    "source_table": "results/simple_graphs/more_graphs/data/09-cpu-vs-workers-read-heavy.csv",
+    "source_sha256": "cdb3236169eecd1a5df8b66e1ea6a1e3146fa3419c6ab260901ffdcbeb3151a3",
+    "x_scale": "log2"
+  },
+  {
+    "id": 10,
+    "title": "Throughput as offered load increases",
+    "file": "10-throughput-vs-offered-rate.png",
+    "svg": "svg/10-throughput-vs-offered-rate.svg",
+    "data": "data/10-throughput-vs-offered-rate.csv",
+    "source_table": "results/simple_graphs/more_graphs/data/10-throughput-vs-offered-rate.csv",
+    "source_sha256": "c63f16a0df9251ab9ec6f0bf54d0dcb750dfc4d9e2a5dbe6c58a82d76dcd580b",
+    "x_scale": "linear"
+  },
+  {
+    "id": 11,
+    "title": "Throughput by file-target concentration",
+    "file": "11-throughput-vs-hotspot.png",
+    "svg": "svg/11-throughput-vs-hotspot.svg",
+    "data": "data/11-throughput-vs-hotspot.csv",
+    "source_table": "results/simple_graphs/more_graphs/data/11-throughput-vs-hotspot.csv",
+    "source_sha256": "24900909b427137f8c7d75600d291bce1b2a7efd0510a0167052cede77dc824c",
+    "x_scale": "linear"
+  },
+  {
+    "id": 12,
+    "title": "Requested sleep and observed polling cycle",
+    "file": "12-requested-vs-observed-polling.png",
+    "svg": "svg/12-requested-vs-observed-polling.svg",
+    "data": "data/12-requested-vs-observed-polling.csv",
+    "source_table": "results/simple_graphs/more_graphs/data/12-requested-vs-observed-polling.csv",
+    "source_sha256": "2eb091dbde0566810253fdd66f729d409382a4ba28ffc8a2dbdeb3f753f1280f",
+    "x_scale": "linear"
+  },
+  {
+    "id": 13,
+    "title": "Peak concurrency for reads and writes",
+    "file": "13-concurrent-reads-vs-writes.png",
+    "svg": "svg/13-concurrent-reads-vs-writes.svg",
+    "data": "data/13-concurrent-reads-vs-writes.csv",
+    "source_table": "results/simple_graphs/more_graphs/data/13-concurrent-reads-vs-writes.csv",
+    "source_sha256": "a36692aae826ab4d8eacb74ce4b4e2e6e960cb68f33d62d74a96a0437df9603e",
+    "x_scale": "linear"
+  },
+  {
+    "id": 14,
+    "title": "Completion delay as offered load increases",
+    "file": "14-completion-delay-vs-offered-rate.png",
+    "svg": "svg/14-completion-delay-vs-offered-rate.svg",
+    "data": "data/14-completion-delay-vs-offered-rate.csv",
+    "source_table": "results/simple_graphs/more_graphs/data/14-completion-delay-vs-offered-rate.csv",
+    "source_sha256": "28c02faa544b4f4c526f71864c3c18392770723f994c7a4909788931b600e50e",
+    "x_scale": "linear"
+  }
+]

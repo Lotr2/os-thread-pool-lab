@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thread Pool Lab · Synchronization experiment</title>
+  <meta name="description" content="A live native-thread experiment comparing busy waiting, polling, and semaphore-based condition variables.">
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to experiment</a>
+<header><div class="identity"><span class="mark" aria-hidden="true">▥</span><strong>THREAD POOL LAB</strong><span class="course">Operating systems / Ch. 4 + 6</span></div><button id="about" class="quiet">How the monitor works</button></header>
+<div class="titlebar"><div><p class="eyebrow">SYNCHRONIZATION EXPERIMENT</p><h1>Watch the work. Understand the wait.</h1><p class="subtitle">One workload, four waiting strategies. Real threads, real file access.</p></div><div class="connection"><span id="connection">Connecting to engine</span><span class="local">LOCAL EXPERIMENT</span></div></div>
+<div class="layout">
+<aside aria-label="Experiment configuration">
+<form id="config"><div class="panel-heading"><h2>Configure run</h2><span>SEED 42</span></div>
+<fieldset id="settings"><legend class="sr-only">Run settings</legend>
+<label for="mode">Implementation</label><select id="mode" name="mode"><option value="cv">Condition variables</option><option value="busy">Busy waiting</option><option value="poll">Periodic polling</option><option value="thread">Thread per request</option></select>
+<p class="field-help" id="mode-help">Reusable workers · Hoare signal-and-wait</p>
+<label for="granularity">Condition granularity</label><select id="granularity" name="granularity"><option value="operation">Per file + operation</option><option value="file">Per file</option><option value="global">Global</option></select>
+<div class="pair"><div><label for="workers">Workers</label><select id="workers" name="workers"><option>1</option><option>2</option><option>4</option><option selected>8</option><option>16</option><option>32</option><option>64</option></select></div><div><label for="files">Shared files</label><input id="files" name="files" type="number" min="1" max="64" value="3" required></div></div>
+<div class="section-label">WORKLOAD</div>
+<label for="pattern">Arrival pattern</label><select id="pattern" name="pattern"><option value="steady">Steady stream</option><option value="burst">Bursts of 12</option></select>
+<div class="pair"><div><label for="rate">Requests / sec</label><input id="rate" name="rate" type="number" min="1" max="100000" value="40" required></div><div><label for="requests">Total requests</label><input id="requests" name="requests" type="number" min="0" max="100000" value="400" required></div></div>
+<label for="read">Reads <output id="read-value" for="read">50%</output><span class="range-end">Writes <span id="write-value">50%</span></span></label><input id="read" name="read" type="range" min="0" max="100" value="50" step="10">
+<label for="target">File targets</label><select id="target" name="target"><option value="uniform">Uniform across files</option><option value="hot">Concentrated on File A</option></select>
+<details><summary>Timing &amp; file settings</summary><label for="service">Synthetic delay / operation (ms)</label><input id="service" name="service" type="number" min="0" max="1000" value="0" required><p class="field-help">0 = real file I/O only. Delay is added before real I/O and labeled synthetic.</p><label for="poll">Polling interval (ms)</label><input id="poll" name="poll" type="number" min="1" max="1000" value="10" required><label for="bytes">File size (bytes)</label><input id="bytes" name="bytes" type="number" min="32" max="1048576" value="4096" required></details>
+</fieldset>
+<button class="primary" id="start" type="submit"><span aria-hidden="true">▶</span> Start experiment</button>
+<div class="run-actions"><button type="button" id="stop" disabled>Stop &amp; drain</button><button type="button" id="reset">Reset view</button></div></form>
+<div class="policy"><strong>Writer preference</strong><p>Readers can share a file. Writers need exclusive access. Waiting writers take priority over new readers.</p><span>Same admission policy in every mode.</span></div>
+</aside>
+<main id="workspace">
+<div class="workspace-heading"><div class="live-title"><h2>Live workspace</h2><span class="status" id="run-status">Ready</span></div><span id="run-note">Start a run to connect the native workers.</span></div>
+<div id="feedback" role="status" aria-live="polite"></div>
+<section class="metrics" aria-label="Run metrics">
+<div><span>COMPLETED / ACCEPTED</span><strong id="completed">—</strong><small id="elapsed">No run yet</small></div>
+<div><span>THROUGHPUT</span><strong id="throughput">—</strong><small>requests / second · average until last completion</small></div>
+<div><span>P95 LATENCY</span><strong id="latency">—</strong><small>milliseconds · accepted to complete</small></div>
+<div><span>PROCESS CPU</span><strong id="cpu">—</strong><small>core equivalents · 1.0 = one core</small></div>
+</section>
+<section class="surface"><div class="section-heading"><div><h2>Incoming task queue</h2><p>FIFO dispatch. A worker reserves its request before waiting for a file.</p></div><span class="mono" id="queue-total">0 queued</span></div><div class="queue" id="task-list"><p class="empty">No requests queued.</p></div></section>
+<section class="surface files-surface"><div class="section-heading"><div><h2>Shared files</h2><p>Concurrent reads. Exclusive writes. Independent files.</p></div><span id="io-mode" class="tag">REAL FILE I/O</span></div><div id="file-list" class="file-list"><p class="empty">File access appears here when the experiment starts.</p></div><div class="legend"><span><i class="reader"></i>Reading</span><span><i class="writer"></i>Writing</span><span><i class="waiting"></i>Waiting</span><span>Version increments on each verified write.</span></div></section>
+<section class="surface"><div class="section-heading"><div><h2>Worker pool</h2><p>Instrumented logical states, sampled every 100 ms.</p></div><span class="mono" id="thread-count">0 threads created</span></div><div id="worker-list" class="workers"><p class="empty">Workers have not started.</p></div><p class="footnote">The state semaphore may also block inside busy waiting. Kernel semaphore queues are not observable.</p></section>
+<div class="bottom-grid"><section class="surface"><div class="section-heading"><div><h2>Condition queues</h2><p id="condition-count">Predicates live in shared state.</p></div><span class="mono" id="handoff">next_count —</span></div><div class="table-wrap"><table><thead><tr><th scope="col">Condition</th><th scope="col">Waiting</th><th scope="col">Worker / request IDs</th></tr></thead><tbody id="condition-list"><tr><td colspan="3" class="empty">No waiters to display.</td></tr></tbody></table></div><div class="wake-stats"><span>Useful <b id="useful">—</b></span><span>Unnecessary <b id="unnecessary">—</b></span><span>Failed checks <b id="checks">—</b></span></div></section>
+<section class="surface chart-panel"><div class="section-heading"><div><h2>Throughput over time</h2><p>Current rate: requests completed in the last second. Drops to 0 when there is no work.</p></div></div><svg id="chart" viewBox="0 0 500 150" role="img" aria-label="No throughput samples yet"><path class="gridline" d="M40 15H485 M40 70H485 M40 125H485"/><text x="40" y="146">0 seconds</text><text id="chart-end" x="410" y="146">—</text><text id="chart-max" x="5" y="20">—</text><path id="chart-line" d=""/></svg><p class="footnote" id="chart-description">A chart will appear from measured engine samples.</p></section></div>
+<section class="surface"><div class="section-heading"><div><h2>Manual requests</h2><p>Submit while running, including after the scheduled trace ends.</p></div></div><form id="manual" class="manual"><div><label for="manual-file">Target file</label><select id="manual-file"><option value="0">File A</option></select></div><div><label for="manual-op">Operation</label><select id="manual-op"><option value="0">Read</option><option value="1">Write</option></select></div><button id="single" type="submit" disabled>Submit one</button><button id="burst" type="button" disabled>Submit burst of 12</button></form></section>
+<section class="surface events"><div class="section-heading"><div><h2>Monitor events</h2><p>Latest 64 queue, admission, and release events. Spin checks are aggregated.</p></div><span class="mono" id="integrity">Integrity: awaiting run</span></div><ol id="event-list"><li class="empty">The next event starts with you.</li></ol></section>
+<footer>Native C++20 threads · Semaphore monitor · Fixed-size checksummed records<span>Headless benchmarks: <code>python tools/benchmark.py --preset smoke</code></span></footer>
+</main></div>
+<dialog id="monitor-dialog" aria-labelledby="monitor-title"><button id="close-about" class="close" aria-label="Close monitor explanation">×</button><p class="eyebrow">THE SYNCHRONIZATION MODEL</p><h2 id="monitor-title">A signal hands over the monitor.</h2><p>The signaler increments <code>next_count</code>, wakes one condition waiter, and blocks on <code>next</code>. That waiter owns the monitor until it waits again or leaves. This is Hoare signal-and-wait semantics.</p><pre>enter: wait(mutex)
+leave: signal(next) if next_count &gt; 0
+       otherwise signal(mutex)
+
+wait:  increment x_count; leave
+       wait(selected FIFO gate); wait(x_sem)
+       decrement x_count
+
+signal: select a queued FIFO waiter
+        increment next_count
+        signal(gate); signal(x_sem)
+        wait(next); decrement next_count</pre><p>Snapshot broadcasts wake each original waiter once. Extra per-waiter gate semaphores make selection deterministic without assuming OS FIFO order.</p><p>Notifications are not stored. Predicates are rechecked after every return. A wake is useful only when it obtains a task or file access. Shutdown returns are counted separately in the raw totals.</p><p>Reader starvation remains possible under an endless stream of writers. Finite accepted traces drain before a run finishes.</p></dialog>
+</body></html>

@@ -1,0 +1,42 @@
+// Local Chrome DevTools QA using Node's built-in WebSocket. No browser packages.
+import fs from 'node:fs';
+const pages=await (await fetch('http://127.0.0.1:9222/json/list')).json();
+const page=pages.find(p=>p.type==='page');
+const ws=new WebSocket(page.webSocketDebuggerUrl);
+await new Promise(r=>ws.addEventListener('open',r,{once:true}));
+let serial=0;const pending=new Map();const errors=[];
+ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result);}if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails);});
+const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++serial;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});
+const evaluate=async expression=>(await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true})).result.value;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const assert=(condition,message)=>{if(!condition)throw Error(message);};
+await send('Page.enable');await send('Runtime.enable');
+await send('Emulation.setDeviceMetricsOverride',{width:1440,height:1100,deviceScaleFactor:1,mobile:false});
+await send('Page.navigate',{url:'http://127.0.0.1:8765'});await sleep(1000);
+assert(await evaluate("document.getElementById('connection').textContent.includes('connected')"),'Bridge disconnected');
+await evaluate("document.getElementById('requests').value=120;document.getElementById('rate').value=40;document.getElementById('service').value=35;document.getElementById('start').click()");
+await sleep(1500);
+assert(await evaluate("document.querySelectorAll('.worker').length===8"),'Workers did not render');
+await evaluate("document.getElementById('burst').click()");await sleep(500);
+for(const width of [1440,900,390,320]){
+  await send('Emulation.setDeviceMetricsOverride',{width,height:1100,deviceScaleFactor:1,mobile:width<500});await sleep(300);
+  const box=await evaluate('({width:innerWidth,body:document.documentElement.scrollWidth})');
+  assert(box.body<=box.width,`Page overflow at ${width}: ${JSON.stringify(box)}`);
+  const png=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});
+  fs.writeFileSync(`runtime/dashboard-${width}.png`,Buffer.from(png.data,'base64'));
+}
+await send('Emulation.setDeviceMetricsOverride',{width:720,height:550,deviceScaleFactor:2,mobile:false});
+assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'),'Overflow at 200% equivalent viewport');
+await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+await evaluate("document.getElementById('about').click()");assert(await evaluate("document.getElementById('monitor-dialog').open"),'Explanation did not open');
+await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+assert(await evaluate("!document.getElementById('monitor-dialog').open"),'Escape did not close dialog');
+await evaluate("document.getElementById('stop').click()");await sleep(1500);
+assert(await evaluate("document.getElementById('run-status').textContent==='Finished'"),'Run did not finish');
+assert(await evaluate("document.getElementById('integrity').textContent.includes('0 detected errors')"),'Integrity failure');
+await evaluate("document.getElementById('reset').click()");await sleep(500);
+assert(await evaluate("document.getElementById('completed').textContent==='—'"),'Reset did not clear metrics');
+assert(errors.length===0,'Browser exceptions: '+JSON.stringify(errors));
+console.log('PASS dashboard: live engine, manual burst, stop/drain, reset, dialog Escape, reduced motion, widths 1440/900/390/320, 200% equivalent viewport; no JS exceptions.');
+ws.close();

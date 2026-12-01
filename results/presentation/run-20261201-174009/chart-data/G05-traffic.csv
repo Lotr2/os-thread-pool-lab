@@ -1,0 +1,25 @@
+panel,series,x,case,metric,n,median,q1,q3
+Completion throughput,A,burst,3.0,throughput_rps,5.0,6939.86,6916.68,7550.15
+Completion throughput,A,steady,2.0,throughput_rps,5.0,7799.71,7401.02,8062.2
+Completion throughput,B,burst,9.0,throughput_rps,5.0,11336.5,11330.6,11351.7
+Completion throughput,B,steady,8.0,throughput_rps,5.0,11435.7,11435.7,11435.8
+Completion throughput,C,burst,15.0,throughput_rps,5.0,2052.46,1996.72,2107.31
+Completion throughput,C,steady,14.0,throughput_rps,5.0,1814.38,1812.1,1835.59
+Completion throughput,D3,burst,21.0,throughput_rps,5.0,11338.6,11310.6,11350.8
+Completion throughput,D3,steady,20.0,throughput_rps,5.0,11435.7,11435.2,11435.7
+CPU cost,A,burst,3.0,cpu_per_1000,5.0,0.37332459207459207,0.3596663752913753,0.38698280885780884
+CPU cost,A,steady,2.0,cpu_per_1000,5.0,0.3460081585081585,0.3277972027972028,0.37218677156177155
+CPU cost,B,burst,9.0,cpu_per_1000,5.0,0.5247027972027972,0.5178744172494173,0.5599868881118881
+CPU cost,B,steady,8.0,cpu_per_1000,5.0,0.534946824009324,0.5224271561771562,0.5372231934731935
+CPU cost,C,burst,15.0,cpu_per_1000,5.0,0.10243662587412587,0.09788388694638694,0.11040355477855478
+CPU cost,C,steady,14.0,cpu_per_1000,5.0,0.17869463869463872,0.1673135198135198,0.18324737762237764
+CPU cost,D3,burst,21.0,cpu_per_1000,5.0,0.3130011655011655,0.2822698135198135,0.3277972027972028
+CPU cost,D3,steady,20.0,cpu_per_1000,5.0,0.3938119172494173,0.3653569347319347,0.43364801864801866
+P95 end-to-end latency,A,burst,3.0,latency_p95_ms,5.0,0.5406,0.532,0.5409
+P95 end-to-end latency,A,steady,2.0,latency_p95_ms,5.0,0.4147,0.41,0.4501
+P95 end-to-end latency,B,burst,9.0,latency_p95_ms,5.0,8.1907,7.9618,9.7385
+P95 end-to-end latency,B,steady,8.0,latency_p95_ms,5.0,0.6099,0.5707,0.6596
+P95 end-to-end latency,C,burst,15.0,latency_p95_ms,5.0,5219.29,5098.9,5272.99
+P95 end-to-end latency,C,steady,14.0,latency_p95_ms,5.0,6159.81,5993.76,6164.81
+P95 end-to-end latency,D3,burst,21.0,latency_p95_ms,5.0,22.9071,21.6514,25.122
+P95 end-to-end latency,D3,steady,20.0,latency_p95_ms,5.0,3.5706,0.8107,3.6793

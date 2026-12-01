@@ -1,0 +1,5 @@
+label,value,low,high,repetitions,source_case,source_metric,factor,unit,display,source_file,variant
+"Requests grouped
+by file",80.2758,80.2758,80.2758,1,,first_reservation_ms,1,milliseconds from experiment start,80.3 ms,chart-data/G17-free-file-delays.csv,clustered
+"Requests interleaved
+across files",1.2929,1.2929,1.2929,1,,first_reservation_ms,1,milliseconds from experiment start,1.3 ms,chart-data/G17-free-file-delays.csv,interleaved

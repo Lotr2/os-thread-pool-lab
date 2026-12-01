@@ -1,0 +1,22 @@
+series,x,y,case,metric,n,q1,q3
+Busy waiting,1.0,13201.4,38,throughput_rps,5,12096.2,14364
+Busy waiting,2.0,16773.8,41,throughput_rps,5,16645.7,16775.5
+Busy waiting,4.0,16747.9,44,throughput_rps,5,13497.5,16772.8
+Busy waiting,8.0,16687.2,47,throughput_rps,5,16123.5,16767
+Busy waiting,16.0,16756.3,50,throughput_rps,5,16754.4,16756.3
+Busy waiting,32.0,16730.6,53,throughput_rps,5,16724.4,16731.5
+Busy waiting,64.0,13473.8,56,throughput_rps,5,12917.8,15299.6
+Polling (10 ms),1.0,10720.0,59,throughput_rps,5,9908.9,10969
+Polling (10 ms),2.0,6654.12,62,throughput_rps,5,5988.37,6777.18
+Polling (10 ms),4.0,3441.86,65,throughput_rps,5,3305.47,3628.74
+Polling (10 ms),8.0,1964.63,68,throughput_rps,5,1945.23,1976.97
+Polling (10 ms),16.0,1382.03,71,throughput_rps,5,1367.39,1384.47
+Polling (10 ms),32.0,1139.48,74,throughput_rps,5,1100.52,1208.79
+Polling (10 ms),64.0,1180.44,77,throughput_rps,5,1143.16,1361.33
+Condition variables,1.0,10023.6,80,throughput_rps,5,9734,10934.8
+Condition variables,2.0,15666.9,83,throughput_rps,5,14032.7,16772.6
+Condition variables,4.0,16712.4,86,throughput_rps,5,15427.8,16765
+Condition variables,8.0,15815.2,89,throughput_rps,5,15805.1,16754.8
+Condition variables,16.0,16749.2,92,throughput_rps,5,14915.3,16749.9
+Condition variables,32.0,16668.9,95,throughput_rps,5,16225.5,16689.6
+Condition variables,64.0,11504.3,98,throughput_rps,5,10616.8,12195.1

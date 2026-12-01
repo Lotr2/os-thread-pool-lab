@@ -1,0 +1,9 @@
+Monitor tests passed: handoff, no-waiter signal, FIFO snapshot, re-wait, shutdown
+PASS cv/global: mixed contention, concurrent readers, independent writers, idle shutdown
+PASS cv/file: mixed contention, concurrent readers, independent writers, idle shutdown
+PASS cv/operation: mixed contention, concurrent readers, independent writers, idle shutdown
+PASS busy/operation: mixed contention, concurrent readers, independent writers, idle shutdown
+PASS poll/operation: mixed contention, concurrent readers, independent writers, idle shutdown
+PASS thread/operation: mixed contention, concurrent readers, independent writers, idle shutdown
+PASS hot-file dispatch effect: free-file request queued 41.0 ms
+PASS 27 experiment cases + malformed trace + native monitor unit tests

@@ -1,0 +1,11 @@
+{
+  "valid_retained_runs": 950,
+  "trace_hash_groups_checked": 145,
+  "summary_cells_checked": 5130,
+  "representative_request_files_checked": 19,
+  "notification_accounting_runs_checked": 950,
+  "status": "passed",
+  "figure_pairs_checked": 27,
+  "all_G01_G17_present": true,
+  "native_fingerprint_matches": true
+}

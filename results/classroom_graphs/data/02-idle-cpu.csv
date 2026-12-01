@@ -1,0 +1,4 @@
+label,value,low,high,repetitions,source_case,source_metric,factor,unit,display
+Busy waiting,76.59125,73.857625,80.13325,5,26,cpu_core_equivalents,12.5,percent of total logical CPU capacity,76.6%
+Polling every 10 ms,0.039016125,0.019508875000000002,0.039029375,5,28,cpu_core_equivalents,12.5,percent of total logical CPU capacity,0.04%
+Condition variables,0.0,0.0,0.048822250000000005,5,30,cpu_core_equivalents,12.5,percent of total logical CPU capacity,0%*

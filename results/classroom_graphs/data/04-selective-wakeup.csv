@@ -1,0 +1,6 @@
+label,strategy,useful,unnecessary,total_returns,source_file,variant,repetitions
+One shared queue,D1,1,3,4,chart-data/G12-counts.csv,writer,1
+"One queue
+for each file",D2,1,1,2,chart-data/G12-counts.csv,writer,1
+"Separate read/write
+queues for each file",D3,1,0,1,chart-data/G12-counts.csv,writer,1

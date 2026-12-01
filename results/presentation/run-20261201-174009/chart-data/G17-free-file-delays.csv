@@ -1,0 +1,9 @@
+workers,variant,file,first_reservation_ms,median_latency_ms
+2,clustered,1,118.56,157.1145
+2,clustered,2,134.478,173.111
+2,interleaved,1,0.9838,67.4537
+2,interleaved,2,20.6906,83.1827
+4,clustered,1,80.2758,118.73249999999999
+4,clustered,2,96.191,134.71200000000002
+4,interleaved,1,1.2929,44.626400000000004
+4,interleaved,2,1.4414,60.302350000000004

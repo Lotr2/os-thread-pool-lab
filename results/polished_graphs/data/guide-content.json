@@ -1,0 +1,169 @@
+{
+  "title": "Graph guide: what the results do and do not show",
+  "intro": "This guide evaluates the fourteen graphs for a 20-minute operating-systems class presentation. A visually clean graph is not automatically strong evidence: the recommendations distinguish a clear measured result, an illustrative access rule, a useful qualification, and a graph that takes more explanation than it earns.",
+  "rules": [
+    "Graphs 03\u201305 all use the semaphore-based condition-variable pool. Their lines change condition grouping. Graphs 03/04 use 32 workers with hotspot traffic; graph05 uses eight workers with uniform traffic. The 04-to-05 contrast changes both settings.",
+    "Throughput is completed work per elapsed second. CPU seconds are processor work summed across cores. Unnecessary returns are logical condition events, not OS context switches. Peak concurrency is not average utilization.",
+    "Most plots show medians of five independent runs. Shaded bands are the middle half of those run-level values, not confidence intervals. Close or overlapping bands weaken a ranking claim. Graph08 is a single staged observation.",
+    "Worker-count plots 01/02/09 use a labelled log\u2082 x axis to keep 1/2/4/8/16/32/64 readable. Each tick doubles the count. Other axes are linear; every y axis begins at zero. Straight segments join tested settings; no intermediate values were measured.",
+    "The tests use finite traces and buffered real file operations, not pure physical-storage measurements or proofs of indefinite steady-state capacity. Every retained task completed, but finite completion does not prove starvation freedom."
+  ],
+  "sequence": "A focused order is 13 \u2192 10 \u2192 06 \u2192 08 \u2192 03 \u2192 04. That moves from access rules, to reuse, to waiting cost, to selective notification, to its CPU consequence. Briefly mention graph05 as the qualification: more conditions do not always pay off. If seven charts are too many, use 08 to explain the mechanism and keep 03 as backup.",
+  "timing": "Allow about 3 minutes for the file-access problem, 4 for the monitor/condition-variable mechanism, 3 for a live demo, 7\u20138 for the selected charts, and 2\u20133 for conclusions/questions. Do not try to show all fourteen. Graph07 is the easiest cut; 11 and 14 usually belong in backup.",
+  "graphs": [
+    {
+      "id": 1,
+      "rating": "Supporting",
+      "decision": "Use one worker-count chart; avoid spending long on both 01 and 02.",
+      "axes": "Worker threads versus completed requests per second. Lines compare busy waiting, polling, and the condition-variable pool. The mix is 90% reads.",
+      "finding": "The condition-variable pool reaches 16,767 requests/s at eight workers, then drops to 11,585 at 64. Polling becomes slower as worker count grows in this workload.",
+      "meaning": "More available worker threads do not guarantee more useful parallel work. This is useful evidence against choosing a large pool simply because more threads are available.",
+      "caution": "The offered rate is 16,780 requests/s, so the plateau does not establish the maximum service capacity. Some early IQR bands are wide. The worker-count axis is log\u2082, with one doubling per tick.",
+      "file": "01-throughput-vs-workers-read-heavy.png",
+      "title": "Throughput by worker count"
+    },
+    {
+      "id": 2,
+      "rating": "Supporting",
+      "decision": "Use with 01 only if the read/write interaction is an important part of your explanation.",
+      "axes": "The same worker-count comparison, now with 90% writes and 10% reads.",
+      "finding": "The condition-variable pool rises from 10,024 requests/s at one worker to 15,815 at eight, then falls to 11,504 at 64.",
+      "meaning": "Write-heavy traffic can also benefit from a moderate pool: writes to different files can overlap. Very large pools can still add overhead. This contradicts a blanket claim that adding workers must hurt write-heavy traffic.",
+      "caution": "Compare with 01 at the same worker count, not by assuming every difference comes from the number of readers. Both are finite offered-load tests, and throughput can be limited by that offered load.",
+      "file": "02-throughput-vs-workers-write-heavy.png",
+      "title": "Throughput by worker count"
+    },
+    {
+      "id": 3,
+      "rating": "Core",
+      "decision": "A strong main-result graph: it measures the notification work the experiment is about.",
+      "axes": "File count versus unnecessary condition returns per 1,000 completed requests. Every line is a condition-variable pool; only condition grouping changes. There are 32 workers and hotspot traffic.",
+      "finding": "At three files, the global condition produces about 22,235 unnecessary returns per 1,000 requests. Per-file/per-operation conditions produce 0.",
+      "meaning": "A shared condition can notify workers whose own predicates remain false. Splitting conditions can reduce that repeated return-and-wait cycle. A value above 1,000 is possible because one task can re-wait multiple times.",
+      "caution": "These are instrumented logical condition returns, not OS context switches. At one file, global and per-file grouping are equivalent. Hotspot probability changes somewhat with file count because the generator uses a fixed forced-hot mixture weight; compare configurations within each file count.",
+      "file": "03-unnecessary-wakes-vs-files.png",
+      "title": "Unnecessary wake-ups by file count"
+    },
+    {
+      "id": 4,
+      "rating": "Core",
+      "decision": "Show after 03: it connects unnecessary notifications to an actual CPU cost.",
+      "axes": "File count versus process CPU seconds per 1,000 completed requests. The three lines use condition variables with different grouping, at 32 workers and hotspot traffic.",
+      "finding": "At three files, CPU cost is 4.323 seconds/1,000 requests for global grouping, versus 0.547 for per-file/per-operation grouping.",
+      "meaning": "In this contested workload, precise notification has a substantial practical benefit, alongside the reduction in unnecessary returns in graph03.",
+      "caution": "CPU seconds sum processor work across cores. They are not wall-clock request latency or energy. This compares complete implementations with common writer preference; it does not isolate each individual bookkeeping instruction.",
+      "file": "04-cpu-vs-files-hotspot.png",
+      "title": "CPU cost by file count"
+    },
+    {
+      "id": 5,
+      "rating": "Qualification",
+      "decision": "Show briefly to keep the conclusion honest. It is not a strong universal ranking.",
+      "axes": "CPU cost versus file count, with uniform targets and eight workers. All lines still use condition variables.",
+      "finding": "At eight files, global grouping uses 0.323 CPU seconds/1,000 requests, while per-file/per-operation grouping uses 0.404. Several other points are close or have overlapping ranges.",
+      "meaning": "More conditions do not automatically minimize CPU cost. When there is less useful selective-wakeup work to save, the extra structures and bookkeeping need not pay off.",
+      "caution": "This graph changes both worker count and target distribution relative to 04. The 04-to-05 difference is not a controlled test of target distribution alone. Treat close or overlapping points as inconclusive rather than declaring a unique winner.",
+      "file": "05-cpu-vs-files-uniform.png",
+      "title": "CPU cost by file count"
+    },
+    {
+      "id": 6,
+      "rating": "Core",
+      "decision": "One of the clearest classroom comparisons; the practical difference is immediately visible.",
+      "axes": "Waiting strategy versus the experiment process\u2019s share of the machine\u2019s total logical CPU capacity. No requests arrive during each 20-second window.",
+      "finding": "Busy waiting used a median 76.59% of the eight-logical-CPU machine. Polling used about 0.039%; the condition-variable median was recorded as zero at the available counter resolution.",
+      "meaning": "Repeatedly checking an empty queue consumes CPU even when no tasks can be completed. Blocking workers avoids that busy-check loop.",
+      "caution": "A displayed zero does not mean literally zero instructions or zero electricity. These are native-process CPU measurements, not whole-machine power or energy measurements. This graph describes idle traffic, not every loaded workload.",
+      "file": "06-idle-cpu.png",
+      "title": "CPU usage while no tasks arrive"
+    },
+    {
+      "id": 7,
+      "rating": "Skip main talk",
+      "decision": "Mostly illustrative. Explain the count verbally, or use as backup if somebody asks how the modes differ.",
+      "axes": "Submitted requests versus native experiment threads created. A new thread per request is compared with a fixed eight-worker pool.",
+      "finding": "The baseline creates one thread for every request; the pool creates eight across all three workload sizes. This is what those modes are configured to do.",
+      "meaning": "It makes thread reuse concrete, but does not establish that the reduction improves performance. Graph10 measures an actual throughput consequence and is usually more useful.",
+      "caution": "Do not present this as an unexpected discovery or proof that a pool always uses less CPU or memory. Runtime and producer threads are excluded from the counts.",
+      "file": "07-threads-created.png",
+      "title": "Threads created by workload size"
+    },
+    {
+      "id": 8,
+      "rating": "Core",
+      "decision": "The best graph for explaining the condition-queue mechanism before showing larger benchmark sweeps.",
+      "axes": "Condition grouping versus the number of returns from a condition wait after only File A is released. Bars separate workers admitted from workers that return to waiting.",
+      "finding": "One writer can proceed. Global grouping causes four returns: one admitted and three re-waits. Per-file grouping causes two: one admitted and one re-wait. Per-file/per-operation grouping causes one admitted return.",
+      "meaning": "The notification should reach a worker whose own eligibility predicate can become true. A more specific condition avoids waking unrelated operations in this staged case.",
+      "caution": "This is one real, controlled event per configuration. Gates deliberately keep B/C busy and all designated waiters are verified queued first. It is a mechanism demonstration, not a statistically repeated performance or immediate-CPU-scheduling claim.",
+      "file": "08-selective-notification.png",
+      "title": "Condition returns after File A is released"
+    },
+    {
+      "id": 9,
+      "rating": "Supporting",
+      "decision": "Useful beside 01 when explaining CPU efficiency. Otherwise keep it as backup.",
+      "axes": "Worker count versus CPU seconds per 1,000 requests for the same 90%-read workload as graph01.",
+      "finding": "Busy waiting rises from 0.12 CPU seconds/1,000 requests at one worker to 1.058 at 64. The condition-variable pool changes from 0.132 to 0.537.",
+      "meaning": "A larger pool can spend more CPU without completing more work. Read together with throughput, this distinguishes resource cost from speed.",
+      "caution": "Polling can use less CPU per task while delivering poor throughput or long waits. Do not pick a winner from this one metric. Points are run-level medians with visible middle-half ranges, not proofs of universal superiority.",
+      "file": "09-cpu-vs-workers-read-heavy.png",
+      "title": "CPU cost by worker count"
+    },
+    {
+      "id": 10,
+      "rating": "Core",
+      "decision": "A clear performance reason for studying reuse; use instead of the largely predictable count graph07.",
+      "axes": "Planned offered requests per second versus achieved throughput. A native thread per request is compared with an eight-worker condition-variable pool, using the same blocking admission rules.",
+      "finding": "At an offered rate of 16,780/s, the baseline completes a median 7,928/s; the pool completes 16,773/s. Both keep up at the lowest offered rate.",
+      "meaning": "The implementations respond differently as demand increases. Reuse sustains the higher tested offered load in these finite runs.",
+      "caution": "Only three offered rates were tested, so this is not a finely located saturation threshold. All requests eventually completed without cap/rejection. The producer can be late, especially in the baseline; graph14 exposes that delay. This does not isolate thread-creation instructions as the only cause.",
+      "file": "10-throughput-vs-offered-rate.png",
+      "title": "Throughput as offered load increases"
+    },
+    {
+      "id": 11,
+      "rating": "Optional",
+      "decision": "Interesting but harder to interpret cleanly. Use only if you have time to discuss an unexpected result.",
+      "axes": "The actual percentage of requests targeting File A versus throughput, with three files, eight workers and balanced reads/writes. The three input distributions yield approximately 33%, 87% and 100% File A traffic.",
+      "finding": "The condition-variable pool drops from 16,758/s to 9,586/s as traffic concentrates. Polling instead rises from 2,018/s to 3,908/s in these runs.",
+      "meaning": "Target concentration changes the bottleneck and can change a mode\u2019s relative behavior. It is a useful counterexample to claiming that condition variables always win or hotspots always affect every strategy in the same direction.",
+      "caution": "The experiment does not isolate why polling improves here. Batching, monitor contention and dispatch interactions are possible explanations, not measured causal conclusions. Avoid inventing a mechanism from the shape of three points.",
+      "file": "11-throughput-vs-hotspot.png",
+      "title": "Throughput by file-target concentration"
+    },
+    {
+      "id": 12,
+      "rating": "Supporting",
+      "decision": "A clear additional OS observation, but secondary to the central condition-variable comparison.",
+      "axes": "Requested polling sleep interval versus the observed mean cycle duration. The grey diagonal is the requested value, a reference rather than measured data.",
+      "finding": "Requesting 1 ms gives an observed mean cycle of 15.767 ms. Requests of 5 and 10 ms also give approximately 15.7\u201315.8 ms; the 50 ms setting gives 62.801 ms.",
+      "meaning": "A configured wait interval and observed progress interval need not match. This helps explain why changing a polling parameter may have less effect than expected.",
+      "caution": "The cycle includes sleep plus monitor reacquisition. This is not an isolated measurement of operating-system timer resolution or sleep accuracy. It is specific to the measured platform and workload.",
+      "file": "12-requested-vs-observed-polling.png",
+      "title": "Requested sleep and observed polling cycle"
+    },
+    {
+      "id": 13,
+      "rating": "Core teaching",
+      "decision": "Use early to establish the access rules. Clear evidence, though not a novel performance discovery.",
+      "axes": "Pure-write versus pure-read workload, showing median peak simultaneous operations in an eight-worker condition-variable pool with three files.",
+      "finding": "The write-only runs reached three simultaneous operations; the read-only runs reached eight. The busy/polling diagnostic runs also reached these same peaks.",
+      "meaning": "Multiple readers may share a file, so file count is not a global reader limit. Writers are exclusive per file; three simultaneous writers require useful work on three distinct files.",
+      "caution": "These are observed peak counts, not time-averaged utilization. Concentrating every write on one file would reduce the possible writer overlap to one. This graph explains the rules rather than ranking waiting mechanisms.",
+      "file": "13-concurrent-reads-vs-writes.png",
+      "title": "Peak concurrency for reads and writes"
+    },
+    {
+      "id": 14,
+      "rating": "Backup",
+      "decision": "Use with 10 if you need to explain producer delay; otherwise it repeats part of the load story with a harder metric.",
+      "axes": "Offered request rate versus P95 completion delay measured from scheduled arrival. The plotted P95 values are calculated per run, then summarized by the median of five runs.",
+      "finding": "At 16,780 offered requests/s, the baseline\u2019s scheduled-arrival-relative P95 is 1,280 ms, versus 4.771 ms for the pool.",
+      "meaning": "Late submission is part of what a request experiences relative to the intended arrival schedule. Measuring only from actual acceptance would hide much of the baseline\u2019s delay.",
+      "caution": "This is not just file-admission delay, nor a percentile of all requests pooled across the five runs. It combines producer lateness, startup/queueing, admission and operation time. Introduce that definition before showing it.",
+      "file": "14-completion-delay-vs-offered-rate.png",
+      "title": "Completion delay as offered load increases"
+    }
+  ]
+}

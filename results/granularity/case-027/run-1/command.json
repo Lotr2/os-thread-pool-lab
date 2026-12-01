@@ -1,0 +1,21 @@
+[
+  "D:\\Uni\\Fall 2026\\OS\\presentation\\build\\pool_lab.exe",
+  "--trace",
+  "D:\\Uni\\Fall 2026\\OS\\presentation\\results\\granularity\\case-027\\trace.csv",
+  "--out",
+  "D:\\Uni\\Fall 2026\\OS\\presentation\\results\\granularity\\case-027\\run-1",
+  "--files",
+  "32",
+  "--workers",
+  "32",
+  "--service",
+  "0",
+  "--bytes",
+  "4096",
+  "--poll",
+  "10",
+  "--mode",
+  "cv",
+  "--granularity",
+  "global"
+]

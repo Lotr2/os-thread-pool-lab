@@ -1,0 +1,3263 @@
+{
+  "created": "2026-12-01T15:39:14.961065+00:00",
+  "cases": [
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 0
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 1
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 2
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 3
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 4
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 5
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 6
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 7
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E0/E1",
+        "instrumentation"
+      ],
+      "case": 8
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 9
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 10
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 11
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 12
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 13
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 14
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 15
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 16
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 17
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 18
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 4680,
+        "bytes": 4096,
+        "requests": 5616,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 19
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E0/E1",
+        "E4",
+        "instrumentation"
+      ],
+      "case": 20
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 21
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 22
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 24708,
+        "pattern": "burst",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E0/E1"
+      ],
+      "case": 23
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 1,
+        "bytes": 4096,
+        "requests": 0,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "A",
+        "duration": 20000
+      },
+      "experiments": [
+        "idle"
+      ],
+      "case": 24
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 5,
+        "bytes": 4096,
+        "requests": 20,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "A"
+      },
+      "experiments": [
+        "sparse"
+      ],
+      "case": 25
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 1,
+        "bytes": 4096,
+        "requests": 0,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B",
+        "duration": 20000
+      },
+      "experiments": [
+        "idle"
+      ],
+      "case": 26
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 5,
+        "bytes": 4096,
+        "requests": 20,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "sparse"
+      ],
+      "case": 27
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 1,
+        "bytes": 4096,
+        "requests": 0,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C",
+        "duration": 20000
+      },
+      "experiments": [
+        "idle"
+      ],
+      "case": 28
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 5,
+        "bytes": 4096,
+        "requests": 20,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "sparse"
+      ],
+      "case": 29
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 1,
+        "bytes": 4096,
+        "requests": 0,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3",
+        "duration": 20000
+      },
+      "experiments": [
+        "idle"
+      ],
+      "case": 30
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 5,
+        "bytes": 4096,
+        "requests": 20,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "sparse"
+      ],
+      "case": 31
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C",
+        "poll": 1
+      },
+      "experiments": [
+        "E1-poll"
+      ],
+      "case": 32
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C",
+        "poll": 5
+      },
+      "experiments": [
+        "E1-poll"
+      ],
+      "case": 33
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C",
+        "poll": 10
+      },
+      "experiments": [
+        "E1-poll"
+      ],
+      "case": 34
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C",
+        "poll": 50
+      },
+      "experiments": [
+        "E1-poll"
+      ],
+      "case": 35
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 36
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 37
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 38
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 39
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 40
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 41
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 42
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 43
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 44
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 45
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 46
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 47
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 48
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 49
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 50
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 51
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 52
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 53
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 54
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 55
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 56
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 57
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 58
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 59
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 60
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 61
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 62
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 63
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 64
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 65
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 66
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 67
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 68
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 69
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 70
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 71
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 72
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 73
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 74
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 75
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 76
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 77
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 78
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 79
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 1,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 80
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 81
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 82
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 2,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 83
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 84
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 85
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 4,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 86
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 87
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 88
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "case": 89
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 90
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 91
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 16,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 92
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 93
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 94
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 95
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 96
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 97
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 64,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2"
+      ],
+      "case": 98
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 0,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2-diagnostic"
+      ],
+      "case": 99
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 100,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E2-diagnostic"
+      ],
+      "case": 100
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 0,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2-diagnostic"
+      ],
+      "case": 101
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 100,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E2-diagnostic"
+      ],
+      "case": 102
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 0,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2-diagnostic"
+      ],
+      "case": 103
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 100,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E2-diagnostic"
+      ],
+      "case": 104
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 105
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 106
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 107
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 108
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 109
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "B"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 110
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 111
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 112
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 113
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 114
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 115
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "C"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 116
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 117
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 118
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 119
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 90,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 120
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 121
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 20590,
+        "bytes": 4096,
+        "requests": 14413,
+        "pattern": "steady",
+        "concentration": 100,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E3"
+      ],
+      "case": 122
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 123
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 124
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 125
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 126
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 127
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 128
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 129
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 130
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 131
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 132
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 133
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 134
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 135
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 136
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 137
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 138
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 139
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 140
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 141
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 142
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 143
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 144
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 145
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 146
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 147
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 148
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 149
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 150
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 151
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 152
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 153
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 154
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 155
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 156
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 157
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 158
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 159
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 160
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 161
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 162
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 163
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 164
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 165
+    },
+    {
+      "config": {
+        "files": 1,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 166
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 167
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 168
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 169
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 170
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 171
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 172
+    },
+    {
+      "config": {
+        "files": 8,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 173
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 174
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 175
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 176
+    },
+    {
+      "config": {
+        "files": 16,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 177
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 178
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 179
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 180
+    },
+    {
+      "config": {
+        "files": 32,
+        "workers": 32,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4"
+      ],
+      "case": 181
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4-write"
+      ],
+      "case": 182
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 10,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D1"
+      },
+      "experiments": [
+        "E4-write"
+      ],
+      "case": 183
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4-write"
+      ],
+      "case": 184
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 10,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D2"
+      },
+      "experiments": [
+        "E4-write"
+      ],
+      "case": 185
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 10,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4-write"
+      ],
+      "case": 186
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 32,
+        "read": 10,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 80,
+        "strategy": "D3"
+      },
+      "experiments": [
+        "E4-write"
+      ],
+      "case": 187
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "B",
+        "minimal": true
+      },
+      "experiments": [
+        "instrumentation"
+      ],
+      "case": 188
+    },
+    {
+      "config": {
+        "files": 3,
+        "workers": 8,
+        "read": 50,
+        "rate": 14040,
+        "bytes": 4096,
+        "requests": 16848,
+        "pattern": "steady",
+        "concentration": 0,
+        "strategy": "D3",
+        "minimal": true
+      },
+      "experiments": [
+        "instrumentation"
+      ],
+      "case": 189
+    }
+  ],
+  "repeats": 5,
+  "measured_runs": 950,
+  "warmups": 190,
+  "timeout_seconds": 45,
+  "estimated_minutes": 23.8,
+  "safety": "One native subprocess at a time; max 64 pooled workers; native cap512; 45s/run; at most100000 requests/run; no power/affinity changes"
+}

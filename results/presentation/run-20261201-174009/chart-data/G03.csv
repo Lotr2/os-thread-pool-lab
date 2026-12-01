@@ -1,0 +1,13 @@
+panel,series,x,case,metric,n,median,q1,q3
+Process CPU,A,A,24.0,cpu_core_equivalents,5.0,0.0,0.0,0.0
+Process CPU,B,B,26.0,cpu_core_equivalents,5.0,6.1273,5.90861,6.41066
+Process CPU,C,C,28.0,cpu_core_equivalents,5.0,0.00312129,0.00156071,0.00312235
+Process CPU,D3,D3,30.0,cpu_core_equivalents,5.0,0.0,0.0,0.00390578
+Failed predicate checks,A,A,24.0,failed_checks_per_second,5.0,0.0,0.0,0.0
+Failed predicate checks,B,B,26.0,failed_checks_per_second,5.0,3312939.1279148203,3185360.3301985785,3333843.0328135076
+Failed predicate checks,C,C,28.0,failed_checks_per_second,5.0,503.84171821408785,502.2249524294682,505.941681645696
+Failed predicate checks,D3,D3,30.0,failed_checks_per_second,5.0,0.3999420084087807,0.3999380096085107,0.39994400783890255
+Peak process working set,A,A,24.0,peak_rss_bytes,5.0,4104192.0,4100096.0,4104192.0
+Peak process working set,B,B,26.0,peak_rss_bytes,5.0,4247552.0,4247552.0,4251648.0
+Peak process working set,C,C,28.0,peak_rss_bytes,5.0,4247552.0,4247552.0,4259840.0
+Peak process working set,D3,D3,30.0,peak_rss_bytes,5.0,4251648.0,4247552.0,4255744.0

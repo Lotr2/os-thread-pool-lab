@@ -1,0 +1,7 @@
+series,x,y,case,metric,n,q1,q3
+Thread per request,3810.0,3809.83,0,throughput_rps,5,3809.78,3809.85
+Thread per request,11440.0,7799.71,2,throughput_rps,5,7401.02,8062.2
+Thread per request,16780.0,7928.05,4,throughput_rps,5,7156.95,8107.66
+Condition-variable pool,3810.0,3809.06,18,throughput_rps,5,3809.03,3809.13
+Condition-variable pool,11440.0,11435.7,20,throughput_rps,5,11435.2,11435.7
+Condition-variable pool,16780.0,16772.9,22,throughput_rps,5,16772.5,16773.3

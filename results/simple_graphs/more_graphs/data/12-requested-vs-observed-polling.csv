@@ -1,0 +1,9 @@
+series,x,y,case,metric,n,q1,q3
+Observed polling cycle,1.0,15.7667,32,mean_poll_elapsed_ms,5,15.7456,15.8702
+Observed polling cycle,5.0,15.7478,33,mean_poll_elapsed_ms,5,15.6945,15.7591
+Observed polling cycle,10.0,15.6971,34,mean_poll_elapsed_ms,5,15.5548,15.8006
+Observed polling cycle,50.0,62.8008,35,mean_poll_elapsed_ms,5,62.8008,62.888
+Requested sleep (reference),1.0,1.0,,requested_sleep_reference,0,1.0,1.0
+Requested sleep (reference),5.0,5.0,,requested_sleep_reference,0,5.0,5.0
+Requested sleep (reference),10.0,10.0,,requested_sleep_reference,0,10.0,10.0
+Requested sleep (reference),50.0,50.0,,requested_sleep_reference,0,50.0,50.0

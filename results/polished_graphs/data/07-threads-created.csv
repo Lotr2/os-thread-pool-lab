@@ -1,0 +1,7 @@
+series,x,y,case,metric,n,q1,q3
+Thread per request,4572,4572.0,0,created_threads,5,4572,4572
+Thread per request,13728,13728.0,2,created_threads,5,13728,13728
+Thread per request,20136,20136.0,4,created_threads,5,20136,20136
+Thread pool (8 workers),4572,8.0,18,created_threads,5,8,8
+Thread pool (8 workers),13728,8.0,20,created_threads,5,8,8
+Thread pool (8 workers),20136,8.0,22,created_threads,5,8,8

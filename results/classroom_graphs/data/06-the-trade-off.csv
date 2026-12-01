@@ -1,0 +1,4 @@
+label,value,low,high,repetitions,source_case,source_metric,factor,unit,display
+One shared queue,0.32324446386946387,0.3073098776223776,0.343731789044289,5,131,cpu_per_1000,1,CPU seconds per 1000 completed requests,
+"Separate read/write
+queues for each file",0.4040559440559441,0.3710482226107226,0.40633158508158507,5,170,cpu_per_1000,1,CPU seconds per 1000 completed requests,

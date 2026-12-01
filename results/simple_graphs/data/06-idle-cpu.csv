@@ -1,0 +1,4 @@
+strategy,cpu_percent,case,source_metric,factor,n
+B,76.59125,26,cpu_core_equivalents,12.5,5
+C,0.039016125,28,cpu_core_equivalents,12.5,5
+D3,0.0,30,cpu_core_equivalents,12.5,5

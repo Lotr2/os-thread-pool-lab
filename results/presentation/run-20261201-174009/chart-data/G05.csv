@@ -1,0 +1,46 @@
+panel,series,x,case,metric,n,median,q1,q3
+Full-window completion throughput,A,3810.0,0.0,throughput_rps,5.0,3809.83,3809.78,3809.85
+Full-window completion throughput,A,11440.0,2.0,throughput_rps,5.0,7799.71,7401.02,8062.2
+Full-window completion throughput,A,16780.0,4.0,throughput_rps,5.0,7928.05,7156.95,8107.66
+Full-window completion throughput,B,3810.0,6.0,throughput_rps,5.0,3809.05,3808.94,3809.33
+Full-window completion throughput,B,11440.0,8.0,throughput_rps,5.0,11435.7,11435.7,11435.8
+Full-window completion throughput,B,16780.0,10.0,throughput_rps,5.0,16773.6,16773.6,16773.7
+Full-window completion throughput,C,3810.0,12.0,throughput_rps,5.0,2367.43,1983.19,2397.76
+Full-window completion throughput,C,11440.0,14.0,throughput_rps,5.0,1814.38,1812.1,1835.59
+Full-window completion throughput,C,16780.0,16.0,throughput_rps,5.0,1964.2,1861.34,1981.25
+Full-window completion throughput,D3,3810.0,18.0,throughput_rps,5.0,3809.06,3809.03,3809.13
+Full-window completion throughput,D3,11440.0,20.0,throughput_rps,5.0,11435.7,11435.2,11435.7
+Full-window completion throughput,D3,16780.0,22.0,throughput_rps,5.0,16772.9,16772.5,16773.3
+CPU cost,A,3810.0,0.0,cpu_per_1000,5.0,0.4511154855643045,0.43402887139107615,0.4647856517935258
+CPU cost,A,11440.0,2.0,cpu_per_1000,5.0,0.3460081585081585,0.3277972027972028,0.37218677156177155
+CPU cost,A,16780.0,4.0,cpu_per_1000,5.0,0.34375645609853,0.34375645609853,0.3926425307906238
+CPU cost,B,3810.0,6.0,cpu_per_1000,5.0,1.6267497812773404,1.5618153980752405,1.7087707786526685
+CPU cost,B,11440.0,8.0,cpu_per_1000,5.0,0.534946824009324,0.5224271561771562,0.5372231934731935
+CPU cost,B,16780.0,10.0,cpu_per_1000,5.0,0.35772348033373064,0.3569477552642034,0.3926425307906238
+CPU cost,C,3810.0,12.0,cpu_per_1000,5.0,0.34517060367454067,0.3315004374453193,0.34517060367454067
+CPU cost,C,11440.0,14.0,cpu_per_1000,5.0,0.17869463869463872,0.1673135198135198,0.18324737762237764
+CPU cost,C,16780.0,16.0,cpu_per_1000,5.0,0.14898688915375446,0.14665872069924515,0.15519467620182759
+CPU cost,D3,3810.0,18.0,cpu_per_1000,5.0,0.922736220472441,0.7757830271216097,1.004757217847769
+CPU cost,D3,11440.0,20.0,cpu_per_1000,5.0,0.3938119172494173,0.3653569347319347,0.43364801864801866
+CPU cost,D3,16780.0,22.0,cpu_per_1000,5.0,0.30961362733412795,0.29254171632896303,0.31116507747318234
+P95 latency,A,3810.0,0.0,latency_p95_ms,5.0,0.3619,0.35,0.5127
+P95 latency,A,11440.0,2.0,latency_p95_ms,5.0,0.4147,0.41,0.4501
+P95 latency,A,16780.0,4.0,latency_p95_ms,5.0,0.4139,0.3957,0.5209
+P95 latency,B,3810.0,6.0,latency_p95_ms,5.0,0.2117,0.1717,0.2167
+P95 latency,B,11440.0,8.0,latency_p95_ms,5.0,0.6099,0.5707,0.6596
+P95 latency,B,16780.0,10.0,latency_p95_ms,5.0,0.7964,0.3022,14.792
+P95 latency,C,3810.0,12.0,latency_p95_ms,5.0,670.128,610.514,1028.9
+P95 latency,C,11440.0,14.0,latency_p95_ms,5.0,6159.81,5993.76,6164.81
+P95 latency,C,16780.0,16.0,latency_p95_ms,5.0,8756.18,8691.81,9344.7
+P95 latency,D3,3810.0,18.0,latency_p95_ms,5.0,0.2192,0.1838,0.3064
+P95 latency,D3,11440.0,20.0,latency_p95_ms,5.0,3.5706,0.8107,3.6793
+P95 latency,D3,16780.0,22.0,latency_p95_ms,5.0,4.2392,2.701,22.8365
+Peak pool backlog,B,3810.0,6.0,peak_backlog,5.0,3.0,2.0,4.0
+Peak pool backlog,B,11440.0,8.0,peak_backlog,5.0,22.0,19.0,31.0
+Peak pool backlog,B,16780.0,10.0,peak_backlog,5.0,29.0,25.0,287.0
+Peak pool backlog,C,3810.0,12.0,peak_backlog,5.0,1845.0,1636.0,1932.0
+Peak pool backlog,C,11440.0,14.0,peak_backlog,5.0,11231.0,10831.0,11859.0
+Peak pool backlog,C,16780.0,16.0,peak_backlog,5.0,17623.0,17612.0,17869.0
+Peak pool backlog,D3,3810.0,18.0,peak_backlog,5.0,1.0,1.0,1.0
+Peak pool backlog,D3,11440.0,20.0,peak_backlog,5.0,58.0,27.0,131.0
+Peak pool backlog,D3,16780.0,22.0,peak_backlog,5.0,182.0,164.0,492.0

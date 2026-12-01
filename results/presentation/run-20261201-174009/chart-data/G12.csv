@@ -1,0 +1,13 @@
+panel,series,x,case,metric,n,median,q1,q3
+readers admitted on File A release,unnecessary,D1,,staged_unnecessary,1,2,2,2
+readers admitted on File A release,unnecessary,D2,,staged_unnecessary,1,0,0,0
+readers admitted on File A release,unnecessary,D3,,staged_unnecessary,1,0,0,0
+readers admitted on File A release,useful,D1,,staged_useful,1,2,2,2
+readers admitted on File A release,useful,D2,,staged_useful,1,2,2,2
+readers admitted on File A release,useful,D3,,staged_useful,1,2,2,2
+writer admitted on File A release,unnecessary,D1,,staged_unnecessary,1,3,3,3
+writer admitted on File A release,unnecessary,D2,,staged_unnecessary,1,1,1,1
+writer admitted on File A release,unnecessary,D3,,staged_unnecessary,1,0,0,0
+writer admitted on File A release,useful,D1,,staged_useful,1,1,1,1
+writer admitted on File A release,useful,D2,,staged_useful,1,1,1,1
+writer admitted on File A release,useful,D3,,staged_useful,1,1,1,1

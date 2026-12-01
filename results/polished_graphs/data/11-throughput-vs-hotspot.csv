@@ -1,0 +1,10 @@
+series,x,y,case,metric,n,q1,q3
+Busy waiting,33.40711731653329,16769.3,46,throughput_rps,5,16768.8,16769.4
+Busy waiting,86.26766558828537,13683.7,106,throughput_rps,5,13491.8,13784.2
+Busy waiting,100.0,11817.6,109,throughput_rps,5,11686,11852.9
+Polling (10 ms),33.40711731653329,2018.13,67,throughput_rps,5,1979.7,2046.91
+Polling (10 ms),86.26766558828537,3770.32,112,throughput_rps,5,3577.2,3947.51
+Polling (10 ms),100.0,3907.71,115,throughput_rps,5,3570.58,4360.94
+Condition variables,33.40711731653329,16758.2,88,throughput_rps,5,16611.6,16767.4
+Condition variables,86.26766558828537,11465.2,118,throughput_rps,5,11120.2,12608.5
+Condition variables,100.0,9586.3,121,throughput_rps,5,9494.17,11123.3

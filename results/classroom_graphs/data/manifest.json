@@ -1,0 +1,74 @@
+{
+  "source_run_set": "run-20261201-174009",
+  "main_graphs": 6,
+  "optional_graphs": 1,
+  "image_size": [
+    1920,
+    1080
+  ],
+  "reused_saved_data": true,
+  "new_experiments": false,
+  "sources": {
+    "summary.csv": "e9e3b62dbdb6cd95807cf9510f7fea2cf3cad6f784ce5db5e41e8ba750a0831d",
+    "chart-data/G12-counts.csv": "36835010ee564014c7311e925fa96fe537887791c330441c28ad8da5cce8eea9",
+    "chart-data/G17-free-file-delays.csv": "d7c50f03bddf660622dba9adb1074603f8fa992f1be03cf91030d4e057a6f47b"
+  },
+  "graphs": [
+    {
+      "name": "01-thread-reuse",
+      "optional": false,
+      "png": "01-thread-reuse.png",
+      "svg": "svg/01-thread-reuse.svg",
+      "data": "data/01-thread-reuse.csv",
+      "notes": ""
+    },
+    {
+      "name": "02-idle-cpu",
+      "optional": false,
+      "png": "02-idle-cpu.png",
+      "svg": "svg/02-idle-cpu.svg",
+      "data": "data/02-idle-cpu.csv",
+      "notes": ""
+    },
+    {
+      "name": "03-worker-count",
+      "optional": false,
+      "png": "03-worker-count.png",
+      "svg": "svg/03-worker-count.svg",
+      "data": "data/03-worker-count.csv",
+      "notes": ""
+    },
+    {
+      "name": "04-selective-wakeup",
+      "optional": false,
+      "png": "04-selective-wakeup.png",
+      "svg": "svg/04-selective-wakeup.svg",
+      "data": "data/04-selective-wakeup.csv",
+      "notes": ""
+    },
+    {
+      "name": "05-cpu-under-contention",
+      "optional": false,
+      "png": "05-cpu-under-contention.png",
+      "svg": "svg/05-cpu-under-contention.svg",
+      "data": "data/05-cpu-under-contention.csv",
+      "notes": ""
+    },
+    {
+      "name": "06-the-trade-off",
+      "optional": false,
+      "png": "06-the-trade-off.png",
+      "svg": "svg/06-the-trade-off.svg",
+      "data": "data/06-the-trade-off.csv",
+      "notes": ""
+    },
+    {
+      "name": "07-optional-pool-blocking",
+      "optional": true,
+      "png": "optional/07-optional-pool-blocking.png",
+      "svg": "optional/07-optional-pool-blocking.svg",
+      "data": "data/07-optional-pool-blocking.csv",
+      "notes": ""
+    }
+  ]
+}

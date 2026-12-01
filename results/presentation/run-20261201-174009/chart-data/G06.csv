@@ -1,0 +1,15 @@
+panel,series,x,case,metric,n,median,q1,q3
+CPU cost,C,1.0,32.0,cpu_per_1000,5.0,0.19349140442890442,0.17414189976689978,0.20259688228438227
+CPU cost,C,5.0,33.0,cpu_per_1000,5.0,0.17755681818181818,0.17186625874125872,0.18666229603729603
+CPU cost,C,10.0,34.0,cpu_per_1000,5.0,0.18097173659673657,0.17983318764568765,0.18780011655011658
+CPU cost,C,50.0,35.0,cpu_per_1000,5.0,0.17983318764568765,0.17300407925407926,0.17983318764568765
+P95 admission delay,C,1.0,32.0,admission_p95_ms,5.0,31.2463,31.0562,31.3657
+P95 admission delay,C,5.0,33.0,admission_p95_ms,5.0,31.5197,31.3776,31.5404
+P95 admission delay,C,10.0,34.0,admission_p95_ms,5.0,31.0054,30.8148,31.3329
+P95 admission delay,C,50.0,35.0,admission_p95_ms,5.0,0.0004,0.0004,0.0005
+Actual polling cycle,C,1.0,32.0,mean_poll_elapsed_ms,5.0,15.7667,15.7456,15.8702
+Actual polling cycle,C,5.0,33.0,mean_poll_elapsed_ms,5.0,15.7478,15.6945,15.7591
+Actual polling cycle,C,10.0,34.0,mean_poll_elapsed_ms,5.0,15.6971,15.5548,15.8006
+Actual polling cycle,C,50.0,35.0,mean_poll_elapsed_ms,5.0,62.8008,62.8008,62.888
+B and D3 reference points at same offered load,B,B,8.0,latency_p95_ms,5.0,0.6099,0.5707,0.6596
+B and D3 reference points at same offered load,D3,D3,20.0,latency_p95_ms,5.0,3.5706,0.8107,3.6793

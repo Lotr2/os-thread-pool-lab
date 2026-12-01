@@ -1,0 +1,45 @@
+{
+  "source_run_set": "run-20261201-174009",
+  "graphs": [
+    {
+      "name": "09-cpu-vs-workers-read-heavy",
+      "png": "09-cpu-vs-workers-read-heavy.png",
+      "svg": "svg/09-cpu-vs-workers-read-heavy.svg",
+      "data": "data/09-cpu-vs-workers-read-heavy.csv"
+    },
+    {
+      "name": "10-throughput-vs-offered-rate",
+      "png": "10-throughput-vs-offered-rate.png",
+      "svg": "svg/10-throughput-vs-offered-rate.svg",
+      "data": "data/10-throughput-vs-offered-rate.csv"
+    },
+    {
+      "name": "11-throughput-vs-hotspot",
+      "png": "11-throughput-vs-hotspot.png",
+      "svg": "svg/11-throughput-vs-hotspot.svg",
+      "data": "data/11-throughput-vs-hotspot.csv"
+    },
+    {
+      "name": "12-requested-vs-observed-polling",
+      "png": "12-requested-vs-observed-polling.png",
+      "svg": "svg/12-requested-vs-observed-polling.svg",
+      "data": "data/12-requested-vs-observed-polling.csv"
+    },
+    {
+      "name": "13-concurrent-reads-vs-writes",
+      "png": "13-concurrent-reads-vs-writes.png",
+      "svg": "svg/13-concurrent-reads-vs-writes.svg",
+      "data": "data/13-concurrent-reads-vs-writes.csv"
+    },
+    {
+      "name": "14-completion-delay-vs-offered-rate",
+      "png": "14-completion-delay-vs-offered-rate.png",
+      "svg": "svg/14-completion-delay-vs-offered-rate.svg",
+      "data": "data/14-completion-delay-vs-offered-rate.csv"
+    }
+  ],
+  "measured_values_checked": 48,
+  "source_sha256": "e9e3b62dbdb6cd95807cf9510f7fea2cf3cad6f784ce5db5e41e8ba750a0831d",
+  "observed_concentration_source": "runs.csv: median of actual_hot_fraction within case",
+  "requested_sleep_line": "Derived reference y=x; no measured repetition count"
+}

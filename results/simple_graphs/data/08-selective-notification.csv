@@ -1,0 +1,7 @@
+strategy,kind,count,source,variant
+D1,useful,1,chart-data/G12-counts.csv,writer
+D2,useful,1,chart-data/G12-counts.csv,writer
+D3,useful,1,chart-data/G12-counts.csv,writer
+D1,unnecessary,3,chart-data/G12-counts.csv,writer
+D2,unnecessary,1,chart-data/G12-counts.csv,writer
+D3,unnecessary,0,chart-data/G12-counts.csv,writer

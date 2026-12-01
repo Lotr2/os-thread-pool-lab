@@ -1,0 +1,5 @@
+panel,series,x,case,metric,n,median,q1,q3
+Same paired traces with predicate counters enabled/disabled,B,minimal checks,188.0,throughput_rps,5.0,11436.0,11435.8,11436.2
+Same paired traces with predicate counters enabled/disabled,B,normal checks,8.0,throughput_rps,5.0,11435.7,11435.7,11435.8
+Same paired traces with predicate counters enabled/disabled,D3,minimal checks,189.0,throughput_rps,5.0,11435.3,11435.0,11435.6
+Same paired traces with predicate counters enabled/disabled,D3,normal checks,20.0,throughput_rps,5.0,11435.7,11435.2,11435.7
